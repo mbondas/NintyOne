@@ -1,0 +1,6 @@
+@NinetyOneCSVParse_HostAddress = http://localhost:5191
+
+GET {{NinetyOneCSVParse_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
